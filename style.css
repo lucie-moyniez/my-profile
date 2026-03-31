@@ -1,0 +1,98 @@
+body { 
+background-color:#F0EFEC; 
+color: #101419;
+font-weight: lighter;
+font-family: georgia;
+}
+h1,h2,h3{
+	font-family: "Lora", serif;
+	font-weight: bold;
+}
+
+h1 { 
+	color: #218380;
+	font-weight: 100;
+	font-size: 32;
+ }
+
+h2{ color: #0A1128;
+	font-weight: lighter;
+	font-size: 24;
+}
+
+a{
+	text-decoration:none;
+	color : #6B72E1;
+	font-weight: bold;
+
+}
+a:hover {
+	color: black;
+}
+
+.container { 
+	width: 700px ;
+	margin: 40px auto;
+}
+
+@media (max-width: 760px) { 
+ .countainer { 
+ 	width: 600px;
+  }
+}
+
+@media (max-width: 500px) { 
+ .countainer { 
+ 	width: 400px;
+  }
+}
+
+.card-white {
+ 	background-color: white ;
+ 	padding: 40px;
+ 	box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+ 	border-radius: 5px; 
+ 	margin: 20px 0px;
+ 	text-align: center;
+}
+.img-circle {
+ 	border-radius: 50%;
+}
+.btn-blue { 
+	background-color: #6B72E1;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 5px;
+}
+.btn-blue:hover{
+    background-color: black;
+    color: white;
+}
+.list-inline li { 
+    display: inline;
+    padding: 10px;
+}
+.list-inline i{
+    font-size: 50px;
+    color: rgb(230, 230, 230);
+}
+.list-inline i:hover {
+    color: black;
+}
+
+#introduction p { 
+	margin-bottom: 40px;
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
